@@ -66,7 +66,7 @@
 
 	{#if showTooltip}
 		<div
-			class="absolute top-2 right-2 rounded-lg bg-gray-800 px-3 py-2 text-sm whitespace-nowrap text-white"
+			class="bg-highlight-dark text-offwhite absolute top-2 right-2 rounded-lg px-3 py-2 text-sm whitespace-nowrap"
 		>
 			Copied to clipboard!
 		</div>
